@@ -4,7 +4,6 @@ module main
 
 import os	// Only to get command line parameters
 import flag	// For parsing command line parameters
-import qr	// Main library usage
 
 
 fn main() {
@@ -35,8 +34,8 @@ fn main() {
 	}
 
 	// generate and printout code
-	code, _ := qr.text_conf(additional_args[0], 
-		qr.CodeConfig{is_inverse: inverse, is_small: small, is_big: big})
+	code, _ := text_conf(additional_args[0], 
+		CodeConfig{is_inverse: inverse, is_small: small, is_big: big})
 	println(code)
 }
 
